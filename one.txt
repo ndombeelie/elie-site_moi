@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Professionnel</title>
+    <link rel="stylesheet" href="/style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="header">
+        <nav class="nav">
+            <h1>Nbe Ndombe Elie</h1> 
+            <div class="nav-buttons">
+                <button class="nav-btn"><i class="fas fa-globe"></i></button>
+                <button class="nav-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </nav>
+    </div>
+
+    <div class="profile-section">
+        <div class="profile-image">
+            <img src="/img/elie.jpg" alt="">
+        </div>
+        <div class="profile-info">
+            <h2 class="profile-title">Consultant en Marketing Digital</h2> 
+            <p class="profile-description">
+                Spécialisé en Marketing et Communication Web,<br>
+                Développement Web et Mobile et desktop
+                
+            </p>
+        </div>
+    </div>
+
+    <section class="services-section">
+        <h2 class="section-title animate-on-scroll">Mes Services</h2>
+        <div class="services-grid">
+            <div class="service-card animate-fade-in">
+                <i class="fas fa-chart-line service-icon"></i>
+                <h3 class="service-title">Marketing Digital</h3>
+                <p class="service-description">
+                    Stratégies SEO/SEA, Social Media,<br>
+                    Content Marketing
+                    Référencement naturel (SEO) : Optimisation du site web pour qu'il apparaisse dans les premiers résultats des moteurs de recherche (Google par exemple), ce qui génère du trafic organique.
+                    Le marketing digital est basé sur des données et des analyses. Cela permet de suivre les performances des campagnes en temps réel et d'ajuster les stratégies en fonction des résultats obtenus. Par exemple, si une annonce ne génère pas les résultats attendus, on peut rapidement modifier l'approche ou le budget.
+                </p>
+            </div>
+
+            <div class="service-card animate-fade-in">
+                <i class="fas fa-code service-icon"></i>
+                <h3 class="service-title">Développement Web</h3>
+                <p class="service-description">
+                    Création de sites web responsives,<br>
+                    Applications web modernes
+                    Développement d'API REST
+                    Création de sites e-commerce
+                    Objectifs du site : Définir le but du site (présentation d'entreprise, e-commerce, blog, etc.).
+                    En résumé, la création de site web passe par une planification soignée, un design adapté, un développement technique, et un suivi constant pour garantir son bon fonctionnement et son succès en ligne.
+                    Développement Mobile
+                </p>
+            </div>
+
+            <div class="service-card animate-fade-in">
+                <i class="fas fa-mobile-alt service-icon"></i>
+                <h3 class="service-title">Développement Mobile</h3>
+                <p class="service-description">
+                    Applications iOS et Android,<br>
+                    Solutions cross-platform
+                    Développement d'applications mobiles
+                    Objectifs de l'application : Définir les objectifs de l'application, comme la résolution d'un problème spécifique, la fourniture d'informations, la gestion de données, etc.
+                    Développement d'applications mobiles : C'est le processus de création de logiciels spécifiques pour les appareils mobiles, tels que les smartphones et les tablettes.
+                    Conception, développement, tests, déploiement et maintenance. Il existe deux approches principales : le développement natif (spécifique à chaque plateforme) et le développement cross-platform (une seule base de code pour plusieurs plateformes).
+                    Développement Web et Mobile
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div class="wood-background animate-on-scroll">
+        <h2 class="section-title animate-fade-in" style="color: white;">Travaillons Ensemble</h2>
+    </div>
+
+    <div class="container">
+        <!-- Mobile Development Card avec image corrigée -->
+        <div class="card">
+            <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?auto=format&fit=crop&w=800&q=80" 
+                     alt="Développement Mobile"
+                     loading="lazy">
+            </div>
+            <div class="card-content">
+                <h2 class="card-title">Développement Mobile</h2>
+                <p class="card-description">
+                    Applications mobiles natives et cross-platform pour iOS et Android.
+                    Solutions innovantes pour une expérience mobile optimale.
+                </p>
+                <div class="tech-tags">
+                    <span class="tag">React Native</span>
+                    <span class="tag">Flutter</span>
+                    <span class="tag">iOS</span>
+                    <span class="tag">Android</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Desktop Development Card -->
+        <div class="card">
+            <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1537884944318-390069bb8665?auto=format&fit=crop&w=800&q=80" 
+                     alt="Développement Desktop"
+                     loading="lazy">
+            </div>
+            <div class="card-content">
+                <h2 class="card-title">Développement Desktop</h2>
+                <p class="card-description">
+                    Développement d'applications bureau performantes et modernes.
+                    Solutions sur mesure pour répondre aux besoins spécifiques des entreprises.
+                </p>
+                <div class="tech-tags">
+                    <span class="tag">Electron</span>
+                    <span class="tag">WPF</span>
+                    <span class="tag">Qt</span>
+                    <span class="tag">JavaFX</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Web Development Card -->
+        <div class="card">
+            <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=800&q=80" 
+                     alt="Développement Web"
+                     loading="lazy">
+            </div>
+            <div class="card-content">
+                <h2 class="card-title">Développement Web</h2>
+                <p class="card-description">
+                    Création de sites web et applications web modernes avec les dernières
+                    technologies front-end et back-end pour une expérience utilisateur optimale.
+                </p>
+                <div class="tech-tags">
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">React</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="main-content">
+        <!-- Contenu principal du site -->
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>À propos de nous</h3>
+                <p>Leader dans la vente de solutions logicielles innovantes. Nous fournissons des solutions sur mesure pour répondre à vos besoins professionnels.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Nos Solutions</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Logiciels de Gestion</a></li>
+                    <li><a href="#">Solutions Cloud</a></li>
+                    <li><a href="#">Sécurité Informatique</a></li>
+                    <li><a href="#">Intelligence Artificielle</a></li>
+                    <li><a href="#">Applications Mobiles</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Centre d'aide</a></li>
+                    <li><a href="#">Documentation</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Communauté</a></li>
+                    <li><a href="#">Contact Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <div class="contact-info">
+                    <i class="fas fa-phone"></i>
+                    <span>+33 1 23 45 67 89</span>
+                </div>
+                <div class="contact-info">
+                    <i class="fas fa-envelope"></i>
+                    <span>contact@softwaresolutions.fr</span>
+                </div>
+                <div class="contact-info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>123 Avenue des Logiciels, Paris</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 Software Solutions. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+
+<script src="/app.js"></script>       
+</body>
+</html>
+
